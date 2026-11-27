@@ -1150,5 +1150,21 @@
     "provincia": "NEUQUEN",
     "rubro": "LIBRERIA",
     "tipoPromocion": "Promoción especial"
+  },
+  {
+    "condiciones": "En toda la tienda",
+    "descripcionBeneficio": null,
+    "descuento": 10,
+    "diasAplicacion": null,
+    "direccion": "GODOY 630",
+    "estado": "Aprobado",
+    "fechaFin": "2026-12-31",
+    "fechaInicio": "2026-12-01",
+    "idComercio": "2165",
+    "localidad": "NEUQUEN",
+    "nombreComercio": "LA BALLENA LOCA",
+    "provincia": "NEUQUEN",
+    "rubro": "Jugueterias y Cotillon",
+    "tipoPromocion": "Descuento porcentual"
   }
 ]
