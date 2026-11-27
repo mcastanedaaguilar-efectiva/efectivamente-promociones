@@ -1155,7 +1155,7 @@
     "condiciones": "En toda la tienda",
     "descripcionBeneficio": null,
     "descuento": 10,
-    "diasAplicacion": null,
+    "diasAplicacion": "Todos los días",
     "direccion": "GODOY 630",
     "estado": "Aprobado",
     "fechaFin": "2026-12-31",
