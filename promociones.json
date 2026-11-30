@@ -1166,5 +1166,21 @@
     "provincia": "NEUQUEN",
     "rubro": "Jugueterias y Cotillon",
     "tipoPromocion": "Campaña navidad"
+  },
+  {
+    "condiciones": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descuento": 10,
+    "diasAplicacion": "Todos los días",
+    "direccion": "ZABALETA 236",
+    "estado": "Aprobado",
+    "fechaFin": "2026-12-31",
+    "fechaInicio": "2026-12-01",
+    "idComercio": "7620",
+    "localidad": "Plottier",
+    "nombreComercio": "La ballena loca",
+    "provincia": "Neuquén",
+    "rubro": "Jugueteria",
+    "tipoPromocion": "Descuento porcentual"
   }
 ]
