@@ -1165,7 +1165,7 @@
     "nombreComercio": "LA BALLENA LOCA",
     "provincia": "NEUQUEN",
     "rubro": "Jugueterías y Cotillón",
-    "tipoPromocion": "Descuento porcentual"
+    "tipoPromocion": "Campaña navidad"
   },
   {
     "condiciones": null,
@@ -1181,6 +1181,6 @@
     "nombreComercio": "LA BALLENA LOCA",
     "provincia": "Neuquén",
     "rubro": "Juguetería",
-    "tipoPromocion": "Descuento porcentual"
+    "tipoPromocion": "Campaña navidad"
   }
 ]
