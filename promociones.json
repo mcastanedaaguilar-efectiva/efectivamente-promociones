@@ -1198,5 +1198,21 @@
     "provincia": "NEUQUÉN",
     "rubro": "INDUMENTARIA",
     "tipoPromocion": "Campaña navidad"
+  },
+  {
+    "condiciones": null,
+    "descripcionBeneficio": null,
+    "descuento": 20,
+    "diasAplicacion": "Todos los días",
+    "direccion": "NACIONES UNIDAS 675",
+    "estado": "Aprobado",
+    "fechaFin": "2026-12-31",
+    "fechaInicio": "2026-12-05",
+    "idComercio": "9803",
+    "localidad": "CIPOLLETTI",
+    "nombreComercio": "SOCO",
+    "provincia": "RÍO NEGRO",
+    "rubro": "INDUMENTARIA",
+    "tipoPromocion": "Campaña navidad"
   }
 ]
