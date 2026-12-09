@@ -1230,5 +1230,21 @@
     "provincia": "Neuquén",
     "rubro": "Bebes y niños",
     "tipoPromocion": "Campaña navidad"
+  },
+  {
+    "condiciones": null,
+    "descripcionBeneficio": null,
+    "descuento": 10,
+    "diasAplicacion": "Todos los días",
+    "direccion": "AV. SAN MARTIN 249",
+    "estado": "Aprobado",
+    "fechaFin": "2026-12-31",
+    "fechaInicio": "2026-12-02",
+    "idComercio": "8142",
+    "localidad": "CATRIEL",
+    "nombreComercio": "MIL MODELITOS",
+    "provincia": "RIO NEGRO",
+    "rubro": "indumentaria",
+    "tipoPromocion": "Campaña navidad"
   }
 ]
