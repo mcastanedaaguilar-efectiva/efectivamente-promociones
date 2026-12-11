@@ -1136,7 +1136,7 @@
     "tipoPromocion": "3 cuotas sin interés"
   },
   {
-    "condiciones": null,
+    "condiciones": "sorteos todos los viernes",
     "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": 15,
     "diasAplicacion": "Todos los días",
