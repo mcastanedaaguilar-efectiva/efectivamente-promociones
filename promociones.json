@@ -1246,5 +1246,21 @@
     "provincia": "RIO NEGRO",
     "rubro": "indumentaria",
     "tipoPromocion": "Campaña navidad"
+  },
+  {
+    "condiciones": null,
+    "descripcionBeneficio": null,
+    "descuento": 10,
+    "diasAplicacion": "Todos los días",
+    "direccion": "ROCA 645",
+    "estado": "Aprobado",
+    "fechaFin": "2026-12-31",
+    "fechaInicio": "2026-12-13",
+    "idComercio": "8885",
+    "localidad": "CUTRAL CO",
+    "nombreComercio": "CAP COLECCION",
+    "provincia": "NEUQUEN",
+    "rubro": "INDUMENTARIA",
+    "tipoPromocion": "Campaña navidad"
   }
 ]
