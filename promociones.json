@@ -797,7 +797,7 @@
     "nombreComercio": "TAKOS",
     "provincia": "NEUQUEN",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -861,7 +861,7 @@
     "nombreComercio": "MULTITIENDA FERNANDEZ",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1021,7 +1021,7 @@
     "nombreComercio": "SPLENDID",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1101,7 +1101,7 @@
     "nombreComercio": "MULTITIENDA LITORAL",
     "provincia": "LA PAMPA",
     "rubro": null,
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1149,7 +1149,7 @@
     "nombreComercio": "TECNOCOMPRO CENTRAL",
     "provincia": "NEUQUEN",
     "rubro": null,
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1165,7 +1165,7 @@
     "nombreComercio": "TIENDA GADIEL",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1181,7 +1181,7 @@
     "nombreComercio": "TIENDA BELEN I",
     "provincia": "RIO NEGRO",
     "rubro": "Marroquineria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1405,7 +1405,7 @@
     "nombreComercio": "MODAS VALENTINA",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1421,7 +1421,7 @@
     "nombreComercio": "TIENDA FLOR",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1437,7 +1437,7 @@
     "nombreComercio": "TIENDA HUENDY",
     "provincia": "NEUQUEN",
     "rubro": "Joyeria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1581,7 +1581,7 @@
     "nombreComercio": "SOMOS ESTILO",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1725,7 +1725,7 @@
     "nombreComercio": "SARELY",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1789,7 +1789,7 @@
     "nombreComercio": "REY DAVID",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
