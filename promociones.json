@@ -881,7 +881,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 171",
@@ -893,7 +893,7 @@
     "nombreComercio": "TIENDA Y ZAPATERIA SOFIA",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -945,7 +945,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SANTA FE 334",
@@ -957,7 +957,7 @@
     "nombreComercio": "TIENDA Y ZAPATERIA DEYMAT",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1069,7 +1069,7 @@
     "nombreComercio": "ZONE",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1085,7 +1085,7 @@
     "nombreComercio": "TIENDA ZONE",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1213,7 +1213,7 @@
     "nombreComercio": "YAZMIN ACCESORIOS",
     "provincia": "NEUQUEN",
     "rubro": "Celulares y electros",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1293,7 +1293,7 @@
     "nombreComercio": "ZEGARRA",
     "provincia": "NEUQUEN",
     "rubro": "Joyeria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1517,7 +1517,7 @@
     "nombreComercio": "TJ CLOTHING",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1601,7 +1601,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVDA. NOVELLA 4944",
@@ -1613,7 +1613,7 @@
     "nombreComercio": "TIENDA Y ZAPATERIA VALENTINA",
     "provincia": "NEUQUEN",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1633,7 +1633,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "PERITO MORENO 517",
@@ -1645,7 +1645,7 @@
     "nombreComercio": "TIENDA SHALOM",
     "provincia": "CHUBUT",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
