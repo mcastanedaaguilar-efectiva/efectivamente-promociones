@@ -845,7 +845,7 @@
     "nombreComercio": "TIENDA LIEN",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -877,7 +877,7 @@
     "nombreComercio": "TIENDA PAOLA",
     "provincia": "RIO NEGRO",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -909,7 +909,7 @@
     "nombreComercio": "TIENDA MENDOZA",
     "provincia": "NEUQUEN",
     "rubro": "Deporte y Fitness",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1053,7 +1053,7 @@
     "nombreComercio": "TIENDA RAFAEL",
     "provincia": "RIO NEGRO",
     "rubro": "Multirubros, Muebles, Hogar y Deco",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1229,7 +1229,7 @@
     "nombreComercio": "TIENDA NESMARTHI",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1261,7 +1261,7 @@
     "nombreComercio": "TIENDA MAYLEN",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1309,7 +1309,7 @@
     "nombreComercio": "TIENDA KEVIN",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1357,7 +1357,7 @@
     "nombreComercio": "TIENDA LUD-ALEN",
     "provincia": "CORDOBA",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1373,7 +1373,7 @@
     "nombreComercio": "TIENDA JHON",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1501,7 +1501,7 @@
     "nombreComercio": "TIENDA LA ELEGANCIA",
     "provincia": "CORDOBA",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1549,7 +1549,7 @@
     "nombreComercio": "TIENDA ROSARIO",
     "provincia": "ENTRE RIOS",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1565,7 +1565,7 @@
     "nombreComercio": "TIENDA JOSHUA",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1709,7 +1709,7 @@
     "nombreComercio": "TIENDA LAYME",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
