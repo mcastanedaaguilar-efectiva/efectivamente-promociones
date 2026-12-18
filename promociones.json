@@ -685,7 +685,7 @@
     "nombreComercio": "LA BALLENA LOCA",
     "provincia": "NEUQUEN",
     "rubro": "Jugueterías y Cotillón",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Descuentos %"
   },
   {
     "condiciones": null,
@@ -701,7 +701,7 @@
     "nombreComercio": "LA BALLENA LOCA",
     "provincia": "Neuquén",
     "rubro": "Juguetería",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Descuentos %"
   },
   {
     "condiciones": null,
@@ -733,7 +733,7 @@
     "nombreComercio": "STILO RODRIGUEZ",
     "provincia": "Neuquén",
     "rubro": "Bebes y niños",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Descuentos %"
   },
   {
     "condiciones": null,
@@ -749,7 +749,7 @@
     "nombreComercio": "MIL MODELITOS",
     "provincia": "RIO NEGRO",
     "rubro": "indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Descuentos %"
   },
   {
     "condiciones": null,
@@ -765,7 +765,7 @@
     "nombreComercio": "CAP COLECCION",
     "provincia": "NEUQUEN",
     "rubro": "INDUMENTARIA",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Descuentos %"
   },
   {
     "condiciones": null,
