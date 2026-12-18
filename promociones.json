@@ -925,7 +925,7 @@
     "nombreComercio": "MODAS JOSUE",
     "provincia": "BUENOS AIRES",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -941,7 +941,7 @@
     "nombreComercio": "MODAS LUISITO",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -973,7 +973,7 @@
     "nombreComercio": "MODAS AYMAR",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1037,7 +1037,7 @@
     "nombreComercio": "MODAS OLICELA",
     "provincia": "NEUQUEN",
     "rubro": "Marroquineria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1197,7 +1197,7 @@
     "nombreComercio": "MODAS NAHUEL",
     "provincia": "LA PAMPA",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1277,7 +1277,7 @@
     "nombreComercio": "LA PICADITA",
     "provincia": "NEUQUEN",
     "rubro": "Supermercados y Almacenes",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1325,7 +1325,7 @@
     "nombreComercio": "MEGAMIX LIMUEL",
     "provincia": "RIO NEGRO",
     "rubro": "Multirubros, Muebles, Hogar y Deco",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1453,7 +1453,7 @@
     "nombreComercio": "MODAS AYMA",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1629,7 +1629,7 @@
     "nombreComercio": "MODAS DJ",
     "provincia": "CHACO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1677,7 +1677,7 @@
     "nombreComercio": "MODAS DRAKE CORZUELA",
     "provincia": "CHACO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1741,7 +1741,7 @@
     "nombreComercio": "MODAS EMILY",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1773,7 +1773,7 @@
     "nombreComercio": "LIFEASTYLE",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1933,7 +1933,7 @@
     "nombreComercio": "MODAS DYLAN",
     "provincia": "CHACO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
