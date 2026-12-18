@@ -784,9 +784,9 @@
     "tipoPromocion": "Campaña navidad"
   },
   {
-    "condiciones": "campaña navidad",
+    "condiciones": null,
     "descripcionBeneficio": null,
-    "descuento": 17,
+    "descuento": 1,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 84",
     "estado": "Aprobado",
