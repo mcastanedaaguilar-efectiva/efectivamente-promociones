@@ -785,7 +785,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 84",
@@ -833,7 +833,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "NOVELLA 4915",
@@ -1009,7 +1009,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "ROCA 475",
@@ -1297,7 +1297,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN JUAN 486",
@@ -1361,7 +1361,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVDA. SAN MARTIN 464",
@@ -1425,7 +1425,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV AVELLANEDA 301",
@@ -1489,7 +1489,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 1179",
@@ -1553,7 +1553,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 237",
@@ -1569,7 +1569,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 365",
@@ -1697,7 +1697,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV. SAN MARTIN 425",
@@ -1713,7 +1713,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "EDUARDO ELORDI 733",
@@ -1777,7 +1777,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "BLUMETTI 550",
