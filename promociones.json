@@ -813,7 +813,7 @@
     "nombreComercio": "CALZADOS NEUQUEN",
     "provincia": "NEUQUEN",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1005,7 +1005,7 @@
     "nombreComercio": "CASA ARCE",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1133,7 +1133,7 @@
     "nombreComercio": "EL MAYORISTA",
     "provincia": "NEUQUEN",
     "rubro": "Supermercados y Almacenes",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1341,7 +1341,7 @@
     "nombreComercio": "CLASSIC HENRY",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
