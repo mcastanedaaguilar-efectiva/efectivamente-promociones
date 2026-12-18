@@ -989,7 +989,7 @@
     "nombreComercio": "A TU STILO",
     "provincia": "RIO NEGRO",
     "rubro": "Jugueterias y Cotillon",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1245,7 +1245,7 @@
     "nombreComercio": "A LA MODA",
     "provincia": "NEUQUEN",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1389,7 +1389,7 @@
     "nombreComercio": "AFFRICA HEART",
     "provincia": "RIO NEGRO",
     "rubro": "Joyeria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1661,7 +1661,7 @@
     "nombreComercio": "AFRICA SAMBA",
     "provincia": "RIO NEGRO",
     "rubro": "Indumentaria",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1693,7 +1693,7 @@
     "nombreComercio": "B Y N CALZADOS CIPO",
     "provincia": "RIO NEGRO",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
@@ -1757,7 +1757,7 @@
     "nombreComercio": "ALKALINO",
     "provincia": "NEUQUEN",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": null
   },
   {
     "condiciones": null,
