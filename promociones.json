@@ -1934,5 +1934,21 @@
     "provincia": "CHACO",
     "rubro": "Indumentaria",
     "tipoPromocion": "Campaña navidad"
+  },
+  {
+    "condiciones": null,
+    "descripcionBeneficio": null,
+    "descuento": null,
+    "diasAplicacion": "Todos los días",
+    "direccion": "PRESIDENTE PERON 1099",
+    "estado": "Aprobado",
+    "fechaFin": null,
+    "fechaInicio": null,
+    "idComercio": "9938",
+    "localidad": "Rincón de los sauces",
+    "nombreComercio": "ROMA",
+    "provincia": "Neuquén",
+    "rubro": "Indumentaria",
+    "tipoPromocion": "3 cuotas sin interés"
   }
 ]
