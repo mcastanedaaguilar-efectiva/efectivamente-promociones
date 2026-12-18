@@ -784,7 +784,7 @@
     "tipoPromocion": "Campaña navidad"
   },
   {
-    "condiciones": null,
+    "condiciones": "campaña navidad",
     "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
