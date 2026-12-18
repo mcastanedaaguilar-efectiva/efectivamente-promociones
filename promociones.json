@@ -1145,9 +1145,9 @@
     "fechaFin": "2026-12-23",
     "fechaInicio": "2026-12-17",
     "idComercio": "7562",
-    "localidad": null,
+    "localidad": "NEUQUEN",
     "nombreComercio": "TECNOCOMPRO CENTRAL",
-    "provincia": null,
+    "provincia": "NEUQUEN",
     "rubro": null,
     "tipoPromocion": "Campaña navidad"
   },
