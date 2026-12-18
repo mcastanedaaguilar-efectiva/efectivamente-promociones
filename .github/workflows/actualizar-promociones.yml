@@ -1,4 +1,5 @@
 
+
 name: Actualizar catalogo Efectivamente
 
 on:
@@ -92,9 +93,29 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promociones.json
 
-          if ! git diff --cached --quiet; then
+          for intento in 1 2 3 4 5; do
+            echo "Intento de publicacion $intento"
+
+            git fetch origin main
+            git reset --mixed origin/main
+            git add promociones.json
+
+            if git diff --cached --quiet; then
+              echo "El catalogo ya esta actualizado."
+              exit 0
+            fi
+
             git commit -m "Actualizar promociones desde Microsoft Lists"
-            git push
-          fi
+
+            if git push origin HEAD:main; then
+              echo "Catalogo publicado correctamente."
+              exit 0
+            fi
+
+            echo "Otra actualizacion modifico el repositorio. Reintentando..."
+            sleep 3
+          done
+
+          echo "Error: no se pudo publicar despues de 5 intentos."
+          exit 1
