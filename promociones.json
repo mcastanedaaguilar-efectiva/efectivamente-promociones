@@ -786,7 +786,7 @@
   {
     "condiciones": null,
     "descripcionBeneficio": "EN TODA LA TIENDA",
-    "descuento": 1,
+    "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 84",
     "estado": "Aprobado",
