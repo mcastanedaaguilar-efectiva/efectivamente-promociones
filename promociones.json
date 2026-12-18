@@ -786,7 +786,7 @@
   {
     "condiciones": "campaña navidad",
     "descripcionBeneficio": null,
-    "descuento": 10,
+    "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 84",
     "estado": "Aprobado",
