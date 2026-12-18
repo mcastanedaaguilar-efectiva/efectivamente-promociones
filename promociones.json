@@ -801,7 +801,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "LEGUIZAMON 263",
@@ -977,7 +977,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 784",
@@ -1233,7 +1233,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 376",
@@ -1377,7 +1377,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV BLUMETTI 485",
@@ -1649,7 +1649,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "BLUMETTI 385",
@@ -1681,7 +1681,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "IRIGOYEN 480",
@@ -1745,7 +1745,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "GODOY N°600",
