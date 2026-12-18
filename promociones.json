@@ -849,7 +849,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 394",
@@ -913,7 +913,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 920",
@@ -929,7 +929,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 168",
@@ -1025,7 +1025,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "ESTEBAN SALVADOR s/n",
@@ -1089,7 +1089,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "EDUARDO CASTEX 36",
@@ -1137,7 +1137,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "JUAN J LASTRA 2400",
@@ -1153,7 +1153,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 853",
@@ -1169,7 +1169,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV COLON 578",
@@ -1185,7 +1185,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "LA PAZ 320",
@@ -1393,7 +1393,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 458",
@@ -1409,7 +1409,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 519",
@@ -1729,7 +1729,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": "EN TODA LA TIENDA",
+    "descripcionBeneficio": null,
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "Av. General Roca n°50",
