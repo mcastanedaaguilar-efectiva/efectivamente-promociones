@@ -161,7 +161,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "LA ESMERALDA 1219",
@@ -177,7 +177,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SALTA 287",
@@ -193,7 +193,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "BLUMETTI 449",
@@ -209,7 +209,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "PANAMA 1099",
@@ -225,7 +225,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "20 DE DICIEMBRE 975",
@@ -241,7 +241,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SALTA 339",
@@ -753,7 +753,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": 10,
     "diasAplicacion": "Todos los días",
     "direccion": "ROCA 645",
@@ -1377,7 +1377,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV BLUMETTI 485",
@@ -1393,7 +1393,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 458",
@@ -1409,7 +1409,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 519",
@@ -1425,7 +1425,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV AVELLANEDA 301",
