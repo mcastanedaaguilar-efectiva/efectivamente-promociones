@@ -1,7 +1,7 @@
 [
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "HIPOLITO IRIGOYEN 390",
@@ -17,7 +17,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "MOSCONI 249",
@@ -33,7 +33,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "INT. TANUZ S/N",
@@ -49,7 +49,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "INT. TANUZ ESQ CALLE 2 S/N",
@@ -1105,7 +1105,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVDA. SAN MARTIN 3055",
@@ -1137,7 +1137,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "JUAN J LASTRA 2400",
@@ -1153,7 +1153,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN MARTIN 853",
@@ -1169,7 +1169,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV COLON 578",
@@ -1185,7 +1185,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "LA PAZ 320",
@@ -1201,7 +1201,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "JUAN DOMINGO PERON 1011",
@@ -1217,7 +1217,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVDA. SAN MARTIN 349",
