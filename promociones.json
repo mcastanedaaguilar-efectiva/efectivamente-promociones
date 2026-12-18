@@ -781,7 +781,7 @@
     "nombreComercio": "Eben Ezer",
     "provincia": "NEUQUEN",
     "rubro": "Calzado",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Promoción especial"
   },
   {
     "condiciones": null,
@@ -829,7 +829,7 @@
     "nombreComercio": "TIO PACO",
     "provincia": "NEUQUEN",
     "rubro": "Supermercados y Almacenes",
-    "tipoPromocion": "Campaña navidad"
+    "tipoPromocion": "Descuentos %"
   },
   {
     "condiciones": null,
