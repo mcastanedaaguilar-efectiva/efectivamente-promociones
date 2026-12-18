@@ -113,7 +113,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV. BLUMETTI 479",
@@ -129,7 +129,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AV. SAN MARTIN 512",
@@ -145,7 +145,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "J. DOMINGO PERON 1277",
@@ -1329,7 +1329,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVELLANEDA 467",
@@ -1345,7 +1345,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "LEANDO N. ALEM 550",
@@ -1361,7 +1361,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVDA. SAN MARTIN 464",
@@ -1825,7 +1825,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SATURNINO TORRES Y PERTICONE",
@@ -1841,7 +1841,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "MITRE 79",
@@ -1857,7 +1857,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "ANTARTIDA ARGENTINA 1111",
@@ -1873,7 +1873,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "JJ LASTRA 2400",
@@ -1889,7 +1889,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "DR. RAMON 4054",
