@@ -786,7 +786,7 @@
   {
     "condiciones": "campaña navidad",
     "descripcionBeneficio": null,
-    "descuento": null,
+    "descuento": 10,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 84",
     "estado": "Aprobado",
@@ -1962,7 +1962,7 @@
     "fechaInicio": null,
     "idComercio": "6649",
     "localidad": "Rincón de los sauces",
-    "nombreComercio": "Infinito moda",
+    "nombreComercio": "INFINITO MODA",
     "provincia": "Neuquén",
     "rubro": "Indumentaria",
     "tipoPromocion": "3 cuotas sin interés"
