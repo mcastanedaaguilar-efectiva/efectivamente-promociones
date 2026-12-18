@@ -65,7 +65,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "PERON 1113",
@@ -81,7 +81,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "PRESIDENTE JUAN DOMINGO PERON 1001",
@@ -97,7 +97,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "IRIGOYEN 390",
@@ -737,7 +737,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": 10,
     "diasAplicacion": "Todos los días",
     "direccion": "AV. SAN MARTIN 249",
@@ -1233,7 +1233,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SARMIENTO 376",
@@ -1249,7 +1249,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "ARROYO LONCOPUE S/N",
@@ -1265,7 +1265,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "GODOY 290",
@@ -1281,7 +1281,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "AVENIDA ROCA 459",
@@ -1297,7 +1297,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "SAN JUAN 486",
@@ -1313,7 +1313,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "BELGRANO 931",
@@ -1793,7 +1793,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "RIO NEGRO 226",
@@ -1809,7 +1809,7 @@
   },
   {
     "condiciones": null,
-    "descripcionBeneficio": null,
+    "descripcionBeneficio": "EN TODA LA TIENDA",
     "descuento": null,
     "diasAplicacion": "Todos los días",
     "direccion": "ALCORTA 86",
