@@ -1950,5 +1950,21 @@
     "provincia": "Neuquén",
     "rubro": "Indumentaria",
     "tipoPromocion": "3 cuotas sin interés"
+  },
+  {
+    "condiciones": null,
+    "descripcionBeneficio": null,
+    "descuento": null,
+    "diasAplicacion": "Todos los días",
+    "direccion": "SALTA 334",
+    "estado": "Aprobado",
+    "fechaFin": null,
+    "fechaInicio": null,
+    "idComercio": "6649",
+    "localidad": "Rincón de los sauces",
+    "nombreComercio": "Infinito moda",
+    "provincia": "Neuquén",
+    "rubro": "Indumentaria",
+    "tipoPromocion": "3 cuotas sin interés"
   }
 ]
