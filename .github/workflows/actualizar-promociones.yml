@@ -119,6 +119,8 @@ jobs:
 
           echo "Error: no se pudo publicar despues de 5 intentos."
           exit 1
+
+          
             publicar_pages:
     needs: actualizar_catalogo
     runs-on: ubuntu-latest
