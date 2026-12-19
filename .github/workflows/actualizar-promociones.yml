@@ -119,3 +119,36 @@ jobs:
 
           echo "Error: no se pudo publicar despues de 5 intentos."
           exit 1
+            publicar_pages:
+    needs: actualizar_catalogo
+    runs-on: ubuntu-latest
+
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Obtener catalogo actualizado
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Configurar GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Construir sitio
+        uses: actions/jekyll-build-pages@v1
+
+      - name: Preparar publicacion
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ./_site
+
+      - name: Publicar en GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
