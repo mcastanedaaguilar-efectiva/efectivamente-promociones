@@ -26,12 +26,69 @@ jobs:
           python3 - <<'PY'
           import json
           import os
-          from datetime import date
+          from datetime import date, datetime
+          from urllib.parse import urlsplit, urlunsplit
+          from urllib.request import Request, build_opener, HTTPRedirectHandler
+          from urllib.error import HTTPError, URLError
+
+          # Solo permitimos enlaces de OneDrive empresarial y SharePoint.
+          def comprobar_url(url):
+              if not isinstance(url, str):
+                  raise ValueError("No se recibio un enlace valido")
+              partes = urlsplit(url)
+              host = (partes.hostname or "").lower()
+              permitido = host.endswith(".sharepoint.com") or host == "1drv.ms" or host.endswith(".1drv.com")
+              if partes.scheme != "https" or not permitido or partes.username or partes.password or partes.port not in (None, 443):
+                  raise ValueError("Enlace fuera de los dominios de OneDrive permitidos")
+              return partes
+
+          class RedireccionSegura(HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  comprobar_url(newurl)
+                  return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+          def descargar_catalogo(url):
+              partes = comprobar_url(url)
+              consulta = [p for p in partes.query.split("&") if p and p.split("=", 1)[0].lower() != "download"]
+              consulta.append("download=1")
+              descarga = urlunsplit((partes.scheme, partes.netloc, partes.path, "&".join(consulta), ""))
+              solicitud = Request(descarga, headers={"Accept": "application/json, application/octet-stream", "User-Agent": "Efectivamente-Catalogo/1.0"})
+              limite = 20 * 1024 * 1024
+              try:
+                  with build_opener(RedireccionSegura()).open(solicitud, timeout=60) as respuesta:
+                      contenido = respuesta.read(limite + 1)
+              except HTTPError as error:
+                  raise ValueError("No se pudo descargar el catalogo: HTTP " + str(error.code)) from None
+              except (URLError, TimeoutError):
+                  raise ValueError("No se pudo acceder al catalogo de OneDrive") from None
+              if len(contenido) > limite:
+                  raise ValueError("El archivo supera el limite de 20 MB")
+              try:
+                  return json.loads(contenido.decode("utf-8-sig"))
+              except (UnicodeError, ValueError):
+                  raise ValueError("OneDrive no devolvio un JSON valido. Verificar acceso y descarga del enlace.") from None
+
+          def interpretar_fecha(valor):
+              if not valor:
+                  return None
+              try:
+                  return date.fromisoformat(valor)
+              except (ValueError, TypeError):
+                  if not isinstance(valor, str):
+                      raise ValueError("Fecha no valida")
+                  return datetime.fromisoformat(valor.replace("Z", "+00:00")).date()
 
           with open(os.environ["EVENT_FILE"], encoding="utf-8") as f:
               evento = json.load(f)
 
-          comercios = evento.get("client_payload", {}).get("comercios")
+          carga = evento.get("client_payload", {})
+          if "url" in carga:
+              comercios = descargar_catalogo(carga["url"])
+          else:
+              comercios = carga.get("comercios")
+
+          if isinstance(comercios, dict):
+              comercios = comercios.get("comercios")
 
           if not isinstance(comercios, list) or not comercios:
               raise ValueError("Catalogo vacio o invalido")
@@ -54,15 +111,15 @@ jobs:
 
               ids.add(identificador)
 
-              if c.get("estado") != "Aprobado":
+              if c.get("estado", c.get("Estado")) != "Aprobado":
                   continue
 
               inicio = c.get("fechaInicio")
               fin = c.get("fechaFin")
 
               try:
-                  fecha_inicio = date.fromisoformat(inicio) if inicio else None
-                  fecha_fin = date.fromisoformat(fin) if fin else None
+                  fecha_inicio = interpretar_fecha(inicio)
+                  fecha_fin = interpretar_fecha(fin)
               except (ValueError, TypeError):
                   raise ValueError("Fecha invalida en comercio " + identificador)
 
@@ -72,7 +129,7 @@ jobs:
               if str(c.get("descuento") or "0") == "0":
                   c["descuento"] = None
 
-              for campo in ("descripcionBeneficio", "condiciones"):
+              for campo in ("descripcionBeneficio", "descripciónBeneficio", "condiciones"):
                   if c.get(campo) in (0, "0", ""):
                       c[campo] = None
 
