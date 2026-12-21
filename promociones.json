@@ -2342,11 +2342,11 @@
     "localidad": "CUTRAL CO",
     "direccion": "AV ROCA 604",
     "rubro": "Indumentaria",
-    "tipoPromocion": null,
+    "tipoPromocion": "3 cuotas sin interés",
     "descuento": null,
     "descripcionBeneficio": null,
     "condiciones": null,
-    "diasAplicacion": null,
+    "diasAplicacion": "Todos los días",
     "estado": "Aprobado",
     "fechaInicio": null,
     "fechaFin": null
